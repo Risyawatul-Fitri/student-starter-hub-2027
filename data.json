@@ -1,0 +1,69 @@
+{
+  "defaultCenter": { "lat": 3.5897, "lng": 98.6739, "zoom": 12 },
+  "places": [
+    {
+      "id": "toko-1",
+      "category": "buku",
+      "name": "Toko Buku Kampus / Gramedia (Contoh Area Medan)",
+      "area": "Medan Baru / USU",
+      "lat": 3.5629,
+      "lng": 98.6563,
+      "note": "Cek stok buku SNPMB/UTBK & referensi kuliah (verifikasi lokasi sebelum submit)."
+    },
+    {
+      "id": "les-1",
+      "category": "les",
+      "name": "Bimbel UTBK Offline Cabang Kampus",
+      "area": "Sunggal / Medan",
+      "lat": 3.5912,
+      "lng": 98.6245,
+      "note": "Fokus TPS, Literasi, dan Penalaran Matematika."
+    },
+    {
+      "id": "laptop-1",
+      "category": "laptop",
+      "name": "Sentra Laptop & Servis Mahasiswa",
+      "area": "Medan Kota",
+      "lat": 3.5852,
+      "lng": 98.6756,
+      "note": "Bandingkan garansi resmi, RAM minimal 16GB untuk koding, dan SSD."
+    }
+  ],
+  "onlineCourses": [
+    {
+      "name": "Paket Intensif UTBK/SNPMB Online",
+      "focus": "Tryout berkala + bedah soal",
+      "priceRange": "Rp300rb - Rp1,2jt",
+      "tag": "SNPMB 2027"
+    },
+    {
+      "name": "Kelas Dasar Logika & Pemrograman",
+      "focus": "Dasar algoritma, Git, web",
+      "priceRange": "Gratis - Rp500rb",
+      "tag": "Maba Tech"
+    }
+  ],
+  "laptops": [
+    {
+      "model": "Laptop Kuliah Harian (Budget)",
+      "major": "umum",
+      "budget": "4-6",
+      "specs": "Ryzen 5 / i5 gen lama, RAM 8-16GB, SSD 512GB",
+      "reason": "Cukup untuk dokumen, presentasi, dan riset."
+    },
+    {
+      "model": "Laptop Koding & Web Dev (Sweet Spot)",
+      "major": "informatika",
+      "budget": "6-9",
+      "specs": "RAM 16GB, SSD 512GB, layar FHD IPS",
+      "reason": "Nyaman untuk VS Code, Docker ringan, dan browser multi-tab."
+    },
+    {
+      "model": "Laptop Desain / Multimedia",
+      "major": "desain",
+      "budget": "9-12",
+      "specs": "Color gamut tinggi, RAM 16-32GB, GPU dedicated",
+      "reason": "Mendukung layout, video pendek, dan aset visual."
+    }
+  ]
+}

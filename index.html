@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Starter Hub 2027</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Student Starter Hub 2027</h1>
+    <p>Peta toko buku, les UTBK/SNPMB & online, serta rekomendasi laptop mahasiswa tanpa API key.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Peta & Lokasi Terdekat</h2>
+      <div class="toolbar">
+        <button data-filter="all" class="active">Semua</button>
+        <button data-filter="buku">Toko Buku</button>
+        <button data-filter="les">Les Offline</button>
+        <button data-filter="laptop">Pusat Laptop</button>
+        <button id="btn-lokasi" type="button">Gunakan Lokasiku</button>
+      </div>
+      <div id="map"></div>
+      <div id="place-list" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>Les Online UTBK/SNPMB</h2>
+      <div id="online-list" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>Rekomendasi Laptop Mahasiswa</h2>
+      <div class="toolbar">
+        <select id="major-filter">
+          <option value="all">Semua Jurusan</option>
+          <option value="informatika">Informatika / Koding</option>
+          <option value="desain">Desain / Kreatif</option>
+          <option value="umum">Umum / Ekonomi</option>
+        </select>
+        <select id="budget-filter">
+          <option value="all">Semua Budget</option>
+          <option value="4-6">Rp4 - 6 Juta</option>
+          <option value="6-9">Rp6 - 9 Juta</option>
+          <option value="9-12">Rp9 - 12 Juta</option>
+        </select>
+      </div>
+      <div id="laptop-list" class="grid"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
